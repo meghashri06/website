@@ -14,6 +14,14 @@ A website I built for **VKS Plastics**, a mosquito net manufacturer and exporter
 
 ![Website home](readme-assets/website.jpg)
 
+**Services: the manufacturing process**
+
+![Services: the manufacturing process](readme-assets/website-services.jpg)
+
+**Contact and quote request**
+
+![Contact and quote request](readme-assets/website-contact.jpg)
+
 ## ❓ Why it was needed
 Dealers, distributors and overseas buyers need one place to see the products, understand the company and send an enquiry.
 
